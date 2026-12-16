@@ -1,6 +1,7 @@
 import './Main.css'
 
 const Main = () => {
+ 
   return (
     <main className="principal">
         <h1 className="principal__tittle">Bienvenido</h1>
